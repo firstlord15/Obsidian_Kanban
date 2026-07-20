@@ -5,15 +5,15 @@ title: "Project AM"
 description: ""
 color: "#8b72be"
 icon: "📋"
-taskIds: ["59t941iwmrte5krk"]
+taskIds: ["6chgcnscmrtg0m5t"]
 customFields: []
 teamMembers: ["Ksu", "Ratmir"]
 savedViews: []
 createdAt: "2026-07-20T15:39:32.718Z"
-updatedAt: "2026-07-20T15:42:44.170Z"
+updatedAt: "2026-07-20T16:33:01.318Z"
 ---
 
 # 📋 Project AM
 
 ## Tasks
-- [ ] [[создать-backend|Создать backend]]
+- [ ] [[создать-бэкэнд|Создать бэкэнд]]
