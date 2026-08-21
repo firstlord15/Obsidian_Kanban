@@ -10,7 +10,7 @@ customFields: []
 teamMembers: ["Ksu", "Ratmir"]
 savedViews: []
 createdAt: "2026-07-20T15:39:32.718Z"
-updatedAt: "2026-08-07T01:04:05.171Z"
+updatedAt: "2026-08-21T22:26:54.201Z"
 ---
 
 # 📋 Project AM
